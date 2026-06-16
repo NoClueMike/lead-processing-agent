@@ -29,6 +29,9 @@ importers:
       '@vercel/slack-bolt':
         specifier: ^1.0.2
         version: 1.0.2(@aws-sdk/credential-provider-web-identity@3.972.13)(@slack/bolt@4.6.0(@types/express@5.0.3))
+      '@vercel/speed-insights':
+        specifier: ^2.0.0
+        version: 2.0.0(next@16.2.6(@opentelemetry/api@1.9.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)
       ai:
         specifier: ^5.0.68
         version: 5.0.68(zod@4.1.12)
@@ -1209,6 +1212,32 @@ packages:
     resolution: {integrity: sha512-y5onITJK5lFchR1lIErn/JO80yYknvVDzERhtQEGfCCIFP/AjvlJKgfXaL0CDnoVobah9QR3e2XnV+KZGH4G4g==}
     peerDependencies:
       '@slack/bolt': ^4.4.0
+
+  '@vercel/speed-insights@2.0.0':
+    resolution: {integrity: sha512-jwkNcrTeafWxjmWq4AHBaptSqZiJkYU5adLC9QBSqeim0GcqDMgN5Ievh8OG1rJ6W3A4l1oiP7qr9CWxGuzu3w==}
+    peerDependencies:
+      '@sveltejs/kit': ^1 || ^2
+      next: '>= 13'
+      nuxt: '>= 3'
+      react: ^18 || ^19 || ^19.0.0-rc
+      svelte: '>= 4'
+      vue: ^3
+      vue-router: ^4
+    peerDependenciesMeta:
+      '@sveltejs/kit':
+        optional: true
+      next:
+        optional: true
+      nuxt:
+        optional: true
+      react:
+        optional: true
+      svelte:
+        optional: true
+      vue:
+        optional: true
+      vue-router:
+        optional: true
 
   '@workflow/astro@4.0.0':
     resolution: {integrity: sha512-yqd0ibUB3L58UZz4jgavL02ugtoqft61M4BK9sJSnl336gb3piTt8rEtUB45r0FhEyeEc4S/5PIZ9P7I6BK+bA==}
@@ -4213,6 +4242,11 @@ snapshots:
       '@vercel/functions': 3.1.4(@aws-sdk/credential-provider-web-identity@3.972.13)
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-web-identity'
+
+  '@vercel/speed-insights@2.0.0(next@16.2.6(@opentelemetry/api@1.9.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)':
+    optionalDependencies:
+      next: 16.2.6(@opentelemetry/api@1.9.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      react: 19.2.1
 
   '@workflow/astro@4.0.0(@opentelemetry/api@1.9.0)(ws@8.18.3)':
     dependencies:
